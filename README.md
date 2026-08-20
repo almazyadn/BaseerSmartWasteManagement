@@ -1,7 +1,7 @@
 # ♻️ Baseer (بصير) | Smart Waste Management System
 
 ## 📌 Project Overview
-Baseer is an IoT-based smart waste monitoring and collection optimization system designed for Riyadh municipalities. Developed as our IT Graduation Project at King Saud University, the system aims to replace traditional fixed-route waste collection with a data-driven approach. 
+Baseer is an IoT-based smart waste monitoring and collection optimization system designed for Riyadh municipalities. Developed as our IT Graduation Project at King Saud University, the system replaces traditional fixed-route waste collection with a data-driven approach. 
 
 By utilizing hardware sensors and a real-time cloud database, Baseer monitors bin fill levels and fire hazards, providing a mobile application for drivers with optimized routing and a comprehensive web dashboard for administrators.
 
@@ -13,18 +13,36 @@ By utilizing hardware sensors and a real-time cloud database, Baseer monitors bi
 * **Domain:** Internet of Things (IoT), Smart Cities, Mobile Development
 
 ## 📂 Repository Structure
-* `/code`: Contains the Flutter source code for both the driver mobile application and the administrator web dashboard, as well as the ESP32 microcontroller firmware.
+* `/mobile-app`: Contains the Flutter source code for the driver mobile application.
+* `/web-dashboard`: Contains the Flutter source code for the administrator web dashboard.
+* `/hardware-esp32`: Contains the C++/Arduino firmware for the ESP32 microcontroller and sensors.
 * `/docs`: Contains the final academic project report, Admin User Guide, and Driver User Guide.
-* `/media`: Demonstration video of the working hardware and software integration.
+* `/executable`: Contains the `31_Baseer_Executable.zip` for iOS simulator testing.
 
 ## 🚀 Key Features
-1. **IoT Hardware Monitoring:** ESP32 integrates with ultrasonic sensors to detect garbage fill levels and gas/fire sensors to detect immediate hazards, transmitting data in real-time.
-2. **Driver Mobile Application (Flutter):** Provides collection drivers with live bin statuses, hazard alerts, and optimized collection routes using Google Maps integration to reduce fuel and time waste.
-3. **Admin Web Dashboard:** Allows supervisors to monitor all city bins, track driver activity, and oversee system performance through a centralized interface.
-4. **Real-Time Synchronization:** Firebase handles live updates between the physical bins, the driver app, and the admin dashboard, ensuring robust offline/reconnection handling.
+1. **IoT Hardware Monitoring:** ESP32 integrates with ultrasonic and fire sensors to transmit live fill levels and hazard alerts.
+2. **Driver Mobile Application:** Provides drivers with live bin statuses and optimized Google Maps routing to reduce fuel and time waste.
+3. **Admin Web Dashboard:** Allows supervisors to oversee city bins, track driver activity, and monitor system performance centrally.
+4. **Real-Time Synchronization:** Firebase handles live, synchronized updates between physical bins, the app, and the dashboard.
 
-## 🔗 Testing
-- **Admin Dashboard (Web):** [Live Link](https://baseer-40cf2.web.app)
+## 🧪 Installation, Testing & Demo
+
+### 📱 Driver Mobile App (iOS Simulator)
+To test the driver mobile application locally on a Mac:
+1. Download and extract `31_Baseer_Executable.zip` from this repository to get the `Runner.app` file.
+2. Open the **Simulator** application on your Mac (Requires iPhone 15 / iOS 13.0+).
+3. Drag and drop `Runner.app` directly onto the Simulator screen to install it.
+4. Click the Baseer icon to launch.
+* **Test Credentials:**
+  * **ID:** `D3`
+  * **Password:** `g*037dZ!`
+
+### 🌐 Admin Dashboard (Web)
+You can access the live administrative dashboard directly from any browser.
+* **Live Link:** [https://baseer-40cf2.web.app](https://baseer-40cf2.web.app)
+* **Test Credentials:**
+  * **Email:** `aljazzialhassan@gmail.com`
+  * **Password:** `Jazzi123!`
 
 ---
 *Group Members: Najla Almazyad, Jood Alkhrashi, Dalal Alyousef, Aljazi Alhassan*  
