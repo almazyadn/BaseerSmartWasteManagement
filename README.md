@@ -41,8 +41,8 @@ To test the driver mobile application locally on a Mac:
 You can access the live administrative dashboard directly from any browser.
 * **Live Link:** [https://baseer-40cf2.web.app](https://baseer-40cf2.web.app)
 * **Test Credentials:**
-  * **Email:** `aljazzialhassan@gmail.com`
-  * **Password:** `Jazzi123!`
+  * **Email:** `najlaalmazyad@gmail.com`
+  * **Password:** `Nalmazyad123!`
 
 ---
 *Group Members: Najla Almazyad, Jood Alkhrashi, Dalal Alyousef, Aljazi Alhassan*  
