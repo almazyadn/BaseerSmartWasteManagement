@@ -23,8 +23,7 @@ By utilizing hardware sensors and a real-time cloud database, Baseer monitors bi
 3. **Admin Web Dashboard:** Allows supervisors to monitor all city bins, track driver activity, and oversee system performance through a centralized interface.
 4. **Real-Time Synchronization:** Firebase handles live updates between the physical bins, the driver app, and the admin dashboard, ensuring robust offline/reconnection handling.
 
-## 🔗 Demo & Testing
-*(Optional: Add a link to your YouTube video demo here if the video was too large for GitHub)*
+## 🔗 Testing
 - **Admin Dashboard (Web):** [Live Link](https://baseer-40cf2.web.app)
 
 ---
